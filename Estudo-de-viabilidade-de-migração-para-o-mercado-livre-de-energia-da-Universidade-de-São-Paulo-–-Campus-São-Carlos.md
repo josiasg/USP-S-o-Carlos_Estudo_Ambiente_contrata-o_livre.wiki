@@ -51,7 +51,7 @@ Aluno: Getúlio Bernardes Cruz, R.A: 229012
 Aluno: Josias Goncalves, RA: 228987
 
 Aluno: Leslie Bastidas Cristobal, RA: 192817
-# ### ## # ![](Downloads)
+
 Aluno: Marcos André Figueiredo valentim, RA: 233456
 
 # Vídeo do Projeto
